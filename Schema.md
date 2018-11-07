@@ -1,0 +1,72 @@
+# Database Schema
+## `users`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`username`       | string  |not null, indexed        |
+|`email`          | string  |not null, indexed, unique|
+|`password_digest`| string  |not null    	      |
+|`session_token`  | string  |not null, indexed, unique|
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
+## `boards`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`title`          | string  |not null                 |
+|`owner_id`       | integer |not null, indexed        |
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
+* `owner_id` references `users`
+* index on `owner_id`
+
+## `lists`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`title`          | string  |not null,                |
+|`board_id`       | integer |not null, indexed        |
+|`position`       | integer |not null                 |
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
+* `board_id` references `board`
+* index on `board_id`
+* index on `[:board_id, :position], unique: true`
+
+## `cards`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`title`          | string  |not null                 |
+|`description`    | text    |not null                 |
+|`list_id`        | integer |not null, indexed        |
+|`position`       | integer |not null, indexed        |
+|`due_date`       |datetime |            	      |
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
+* `list_id` references `list`
+* index on `list_id`
+* index on `[:list_id, :position], unique: true`
+
+## `boards_users`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`board_id`       | integer |not null, indexed        |
+|`user_id`        | integer |not null, indexed        |
+* `board_id` references `board`
+* `user_id` references `user`
+* index on `board_id`
+* index on `user_id`
+
+## `comments`
+|column name      |data type|       details           |
+|-----------------|---------|-------------------------|
+|`id`             | integer |not null, primary key    |
+|`card_id`        | string  |not null, indexed        |
+|`body`           | text    |not null                 |
+* `card_id` references `card`
+* index on `card_id`
