@@ -57,6 +57,8 @@
 |`id`             | integer |not null, primary key    |
 |`board_id`       | integer |not null, indexed        |
 |`user_id`        | integer |not null, indexed        |
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
 * `board_id` references `board`
 * `user_id` references `user`
 * index on `board_id`
@@ -66,9 +68,11 @@
 |column name      |data type|       details           |
 |-----------------|---------|-------------------------|
 |`id`             | integer |not null, primary key    |
-|`commenter_id`  | integer |not null, indexed        |
+|`commenter_id`   | integer |not null, indexed        |
 |`card_id`        | integer |not null, indexed        |
 |`body`           | text    |not null                 |
+|`created_at`     |datetime |not null   	      |
+|`updated_at`     |datetime |not null          	      |
 * `commenter_id` references `user`
 * `card_id` references `card`
 * index on `commenter_id`
