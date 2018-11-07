@@ -66,7 +66,10 @@
 |column name      |data type|       details           |
 |-----------------|---------|-------------------------|
 |`id`             | integer |not null, primary key    |
-|`card_id`        | string  |not null, indexed        |
+|`commenter_id`  | integer |not null, indexed        |
+|`card_id`        | integer |not null, indexed        |
 |`body`           | text    |not null                 |
+* `commenter_id` references `user`
 * `card_id` references `card`
+* index on `commenter_id`
 * index on `card_id`
