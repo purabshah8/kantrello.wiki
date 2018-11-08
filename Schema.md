@@ -43,7 +43,7 @@
 |`title`          | string  |not null                 |
 |`description`    | text    |not null                 |
 |`list_id`        | integer |not null, indexed        |
-|`position`       | integer |not null, indexed        |
+|`position`       | integer |not null,                |
 |`due_date`       |datetime |            	      |
 |`created_at`     |datetime |not null   	      |
 |`updated_at`     |datetime |not null          	      |
