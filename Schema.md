@@ -51,7 +51,7 @@
 * index on `list_id`
 * index on `[:list_id, :position], unique: true`
 
-## `boards_users`
+## `board_shares`
 |column name      |data type|       details           |
 |-----------------|---------|-------------------------|
 |`id`             | integer |not null, primary key    |
