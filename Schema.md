@@ -41,7 +41,7 @@
 |-----------------|---------|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`title`          | string  |not null                 |
-|`description`    | text    |not null                 |
+|`description`    | text    |                         |
 |`list_id`        | integer |not null, indexed        |
 |`position`       | integer |not null,                |
 |`due_date`       |datetime |            	      |
