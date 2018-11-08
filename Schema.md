@@ -27,7 +27,7 @@
 |column name      |data type|       details           |
 |-----------------|---------|-------------------------|
 |`id`             | integer |not null, primary key    |
-|`title`          | string  |not null,                |
+|`title`          | string  |not null                 |
 |`board_id`       | integer |not null, indexed        |
 |`position`       | integer |not null                 |
 |`created_at`     |datetime |not null   	      |
@@ -43,7 +43,7 @@
 |`title`          | string  |not null                 |
 |`description`    | text    |                         |
 |`list_id`        | integer |not null, indexed        |
-|`position`       | integer |not null,                |
+|`position`       | integer |not null                 |
 |`due_date`       |datetime |            	      |
 |`created_at`     |datetime |not null   	      |
 |`updated_at`     |datetime |not null          	      |
