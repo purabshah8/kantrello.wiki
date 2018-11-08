@@ -16,6 +16,7 @@ Kantrello, a Trello clone, is based on the kanban board system where users can c
 * Boards contain lists which in turn contain cards
 * Cards have a title and description and represent a task to be completed 
 * Cards can be moved from one list to another within boards
+* Cards can be moved and copied across boards
 
 ### 5. Sharing Boards
 * Boards can be shared with other users
