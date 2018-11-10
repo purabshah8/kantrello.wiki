@@ -119,6 +119,18 @@
             due_date: "",
           },
         },
+        users: {
+          1: {
+            id: 1,
+            username: "purabshah8",
+            email: "purabshah8@example.com",
+          },
+          2: {
+            id: 2,
+            username: "aA_student",
+            email: "aA_student@appacademy.io",
+          },
+        },
       },
       errors: {
         login: [],
