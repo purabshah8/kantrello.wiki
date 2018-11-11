@@ -8,6 +8,7 @@
 |`name`           | string  |not null                 |
 |`initials`       | string  |not null                 |
 |`bio`            | string  |           	      |
+|`avatar_url`     | string  |           	      |
 |`password_digest`| string  |not null    	      |
 |`session_token`  | string  |not null, indexed, unique|
 |`created_at`     |datetime |not null   	      |
