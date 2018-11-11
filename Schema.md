@@ -1,11 +1,12 @@
 # Database Schema
 ## `users`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
+|`email`          | string  |not null, unique         |
 |`username`       | string  |not null, indexed        |
 |`name`           | string  |not null                 |
-|`email`          | string  |not null, unique         |
+|`initials`       | string  |not null                 |
 |`bio`            | string  |           	      |
 |`password_digest`| string  |not null    	      |
 |`session_token`  | string  |not null, indexed, unique|
@@ -16,7 +17,7 @@
 
 ## `boards`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`title`          | string  |not null                 |
 |`owner_id`       | integer |not null, indexed        |
@@ -27,7 +28,7 @@
 
 ## `lists`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`title`          | string  |not null                 |
 |`board_id`       | integer |not null, indexed        |
@@ -40,7 +41,7 @@
 
 ## `cards`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`title`          | string  |not null                 |
 |`description`    | text    |                         |
@@ -55,7 +56,7 @@
 
 ## `board_shares`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`board_id`       | integer |not null, indexed        |
 |`user_id`        | integer |not null, indexed        |
@@ -68,7 +69,7 @@
 
 ## `comments`
 |column name      |data type|       details           |
-|-----------------|---------|-------------------------|
+|-----------------|:-------:|-------------------------|
 |`id`             | integer |not null, primary key    |
 |`commenter_id`   | integer |not null, indexed        |
 |`card_id`        | integer |not null, indexed        |
