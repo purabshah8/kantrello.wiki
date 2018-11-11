@@ -124,11 +124,13 @@
             id: 1,
             username: "purabshah8",
             email: "purabshah8@example.com",
+            board_ids: [1],
           },
           2: {
             id: 2,
             username: "aA_student",
             email: "aA_student@appacademy.io",
+            board_ids: [1, 2],
           },
         },
       },
