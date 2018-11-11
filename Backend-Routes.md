@@ -9,6 +9,8 @@
 ### `users`
 
 * `POST /api/users` - create new user
+* `PATCH /api/users/:id` - modify user
+* `DELETE /api/users/:id` - delete user
 
 ### `session`
 
