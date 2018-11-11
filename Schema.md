@@ -6,6 +6,7 @@
 |`username`       | string  |not null, indexed        |
 |`name`           | string  |not null                 |
 |`email`          | string  |not null, indexed, unique|
+|`bio`            | string  |           	      |
 |`password_digest`| string  |not null    	      |
 |`session_token`  | string  |not null, indexed, unique|
 |`created_at`     |datetime |not null   	      |
