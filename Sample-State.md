@@ -122,14 +122,22 @@
         users: {
           1: {
             id: 1,
-            username: "purabshah8",
             email: "purabshah8@example.com",
+            username: "purabshah8",
+            name: "Purab Shah",
+            initials: "PS"
+            bio: "",
+            avatar_url: ""
             board_ids: [1],
           },
           2: {
             id: 2,
-            username: "aA_student",
             email: "aA_student@appacademy.io",
+            username: "aA_student",
+            name: "App Academy Student",
+            initials: "AAS"
+            bio: "Student attending App Academy",
+            avatar_url: "http://appacademy.io/images/default.jpg"
             board_ids: [1, 2],
           },
         },
