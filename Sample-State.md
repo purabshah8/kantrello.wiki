@@ -148,5 +148,5 @@
         list: ["Title cannot be blank"],
         card: [],
       },
-      session: { current_user_id: 2 },
+      session: { currentUserId: 2 },
     }
