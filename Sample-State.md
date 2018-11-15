@@ -6,12 +6,14 @@
           1: {
             id: 1,
             title: "Team Full Stack Project",
+            starred: true
             user_ids: [1, 2],
             list_ids: [1, 2, 4],
           },
           2: {
             id: 2,
             title: "Job Search",
+            starred: false
             user_ids: [2],
             list_ids: [3, 5, 6],
           },
@@ -148,5 +150,5 @@
         list: ["Title cannot be blank"],
         card: [],
       },
-      session: { currentUserId: 2 },
+      session: { current_user_id: 2 },
     }
